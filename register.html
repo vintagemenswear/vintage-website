@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Register Page</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px 20px;
+  background:
+  linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1400&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+.container{
+  width:100%;
+  max-width:1100px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(14px);
+  border-radius:25px;
+  overflow:hidden;
+  display:flex;
+  box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+/* LEFT SIDE */
+
+.left{
+  flex:1;
+  background:
+  linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+  padding:60px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.left h1{
+  font-size:52px;
+  margin-bottom:20px;
+  line-height:1.2;
+}
+
+.left p{
+  color:#ddd;
+  line-height:1.8;
+  font-size:16px;
+}
+
+/* RIGHT SIDE */
+
+.right{
+  flex:1;
+  background:rgba(17,17,17,0.95);
+  padding:50px;
+  color:#fff;
+}
+
+.logo{
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.logo span{
+  color:#c59d5f;
+}
+
+.subtitle{
+  color:#bbb;
+  margin-bottom:35px;
+}
+
+.input-group{
+  margin-bottom:20px;
+}
+
+.input-group label{
+  display:block;
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.input-group input{
+  width:100%;
+  padding:15px;
+  border:none;
+  outline:none;
+  border-radius:12px;
+  background:#222;
+  color:#fff;
+  font-size:15px;
+}
+
+.input-group input::placeholder{
+  color:#888;
+}
+
+.row{
+  display:flex;
+  gap:15px;
+}
+
+.row .input-group{
+  flex:1;
+}
+
+.checkbox{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin:20px 0;
+  font-size:14px;
+  color:#ccc;
+}
+
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#c59d5f;
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+  font-weight:600;
+}
+
+button:hover{
+  background:#a67c3d;
+}
+
+.login-link{
+  margin-top:25px;
+  text-align:center;
+  color:#aaa;
+}
+
+.login-link a{
+  color:#c59d5f;
+  text-decoration:none;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+  .container{
+    flex-direction:column;
+  }
+
+  .left{
+    min-height:300px;
+    text-align:center;
+    padding:40px;
+  }
+
+  .left h1{
+    font-size:40px;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .right{
+    padding:35px 25px;
+  }
+
+  .left{
+    padding:30px 25px;
+  }
+
+  .left h1{
+    font-size:30px;
+  }
+
+  .row{
+    flex-direction:column;
+    gap:0;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT -->
+
+  <div class="left">
+
+    <h1>
+      Join Vintage Mens Wear
+    </h1>
+
+    <p>
+      Create your account and explore premium vintage fashion
+      designed for modern gentlemen with timeless style.
+    </p>
+
+  </div>
+
+  <!-- RIGHT -->
+
+  <div class="right">
+
+    <div class="logo">
+      Vintage <span>Mens Wear</span>
+    </div>
+
+    <div class="subtitle">
+      Create your new account
+    </div>
+
+    <form>
+
+      <div class="row">
+
+        <div class="input-group">
+          <label>First Name</label>
+          <input type="text" placeholder="First name">
+        </div>
+
+        <div class="input-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Last name">
+        </div>
+
+      </div>
+
+      <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email">
+      </div>
+
+      <div class="input-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number">
+      </div>
+
+      <div class="row">
+
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="Password">
+        </div>
+
+        <div class="input-group">
+          <label>Confirm Password</label>
+          <input type="password" placeholder="Confirm password">
+        </div>
+
+      </div>
+
+      <div class="checkbox">
+
+        <input type="checkbox">
+
+        <span>
+          I agree to the Terms & Conditions
+        </span>
+
+      </div>
+
+      <button type="submit">
+        Create Account
+      </button>
+
+    </form>
+
+    <div class="login-link">
+
+      Already have an account?
+      <a href="#">Login</a>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

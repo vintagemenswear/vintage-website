@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Page</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:
+  linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+  url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1400&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+}
+
+.login-container{
+  width:400px;
+  max-width:90%;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:20px;
+  padding:40px;
+  color:#fff;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.logo{
+  text-align:center;
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.logo span{
+  color:#c59d5f;
+}
+
+.subtitle{
+  text-align:center;
+  color:#ddd;
+  margin-bottom:35px;
+  font-size:14px;
+}
+
+.input-box{
+  margin-bottom:20px;
+}
+
+.input-box label{
+  display:block;
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.input-box input{
+  width:100%;
+  padding:14px;
+  border:none;
+  outline:none;
+  border-radius:10px;
+  background:rgba(255,255,255,0.15);
+  color:#fff;
+  font-size:15px;
+}
+
+.input-box input::placeholder{
+  color:#ddd;
+}
+
+.options{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+  font-size:14px;
+}
+
+.options a{
+  color:#c59d5f;
+  text-decoration:none;
+}
+
+.login-btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:#c59d5f;
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+  font-weight:600;
+}
+
+.login-btn:hover{
+  background:#a67c3d;
+}
+
+.register{
+  text-align:center;
+  margin-top:25px;
+  font-size:14px;
+  color:#ddd;
+}
+
+.register a{
+  color:#c59d5f;
+  text-decoration:none;
+  font-weight:500;
+}
+
+@media(max-width:500px){
+
+  .login-container{
+    padding:30px 25px;
+  }
+
+  .logo{
+    font-size:26px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+  <div class="logo">
+    Vintage <span>Mens Wear</span>
+  </div>
+
+  <div class="subtitle">
+    Welcome back! Login to continue shopping.
+  </div>
+
+  <form>
+
+    <div class="input-box">
+      <label>Email Address</label>
+      <input type="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="input-box">
+      <label>Password</label>
+      <input type="password" placeholder="Enter your password" required>
+    </div>
+
+    <div class="options">
+
+      <label>
+        <input type="checkbox">
+        Remember me
+      </label>
+
+      <a href="#">Forgot Password?</a>
+
+    </div>
+
+    <button type="submit" class="login-btn">
+      Login
+    </button>
+
+  </form>
+
+  <div class="register">
+    Don't have an account?
+    <a href="#">Register</a>
+  </div>
+
+</div>
+
+</body>
+</html>
